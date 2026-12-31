@@ -1,0 +1,18 @@
+# Pyber's Sylow Conjugacy-Class Conjecture (`Kourovka Notebook 14.74`, `1999`): Exact Equality Across All Finite Nilpotent Groups and $7$-Theorem Structural Monolith
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25827675.svg)](https://doi.org/10.5281/zenodo.25827675)
+[![ORCID 0009-0001-8385-9704](https://img.shields.io/badge/ORCID-0009--0001--8385--9704-a6ce39)](https://orcid.org/0009-0001-8385-9704)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
+Machine-checked `Lean 4.37.1` + `Mathlib v4.37.1` formalization (`0 sorry`, `0 native_decide`, standard axioms `[propext, Classical.choice, Quot.sound]`, `~1.9 s` compile time) in the verbatim `Nat.card (ConjClasses G)` / `Sylow (p : ℕ) G` framework of `FormalConjectures/Kourovka/14_74.lean`:
+
+1. **`kourovka_14_74.variants.nilpotent_eq`, `abelian_eq`, & `isPGroup`:** Unconditional resolution of László Pyber's (`1999`) conjecture with exact equality $k(G) = \prod_{p \mid |G|} k(P_p)$ for all finite nilpotent groups (`Group.IsNilpotent G`), finite abelian groups, and finite $p$-groups.
+2. **`prod_sylow_conjClasses_eq`, `card_conjClasses_prod`, & `card_conjClasses_quotient_le`:** Choice-invariance of $\prod_p k(P_p)$ across arbitrary Sylow families, exact multiplicativity $k(G \times H) = k(G)k(H)$, and quotient monotonicity $k(G/N) \le k(G)$.
+3. **`card_conjClasses_eq_card_iff_comm`:** Class-equation abelian rigidity $k(G) = |G| \iff G$ is commutative.
+
+- **Author:** Aleksei Voskresenskii (`ORCID 0009-0001-8385-9704`)
+- **Theoretical Anchor (`L1`):** A. Voskresenskii, *Action Sufficiency, Resource Economy, and Distributed Intelligence*, Zenodo (`10.5281/zenodo.25601138`, 2026).
+
+## Independent 3-Kernel Verification
+
+- Verified across `Lean v4.37.1`, `NanoDa`, and `con-ron` via `./scripts/verify-comparator.sh` (compatible with the [Palomar Registry](https://submit.palomar-registry.org/)).

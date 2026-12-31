@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kourovka.«14.74».prod_sylow_conjClasses_eq",
+    "Kourovka.«14.74».card_conjClasses_prod",
+    "Kourovka.«14.74».card_conjClasses_quotient_le",
+    "Kourovka.«14.74».card_conjClasses_eq_card_iff_comm",
+    "Kourovka.«14.74».kourovka_14_74.variants.isPGroup",
+    "Kourovka.«14.74».kourovka_14_74.variants.abelian_eq",
+    "Kourovka.«14.74».kourovka_14_74.variants.nilpotent_eq"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
