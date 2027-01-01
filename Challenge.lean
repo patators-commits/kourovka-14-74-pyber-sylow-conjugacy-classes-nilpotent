@@ -12,7 +12,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«14.74»
+namespace Kourovka.P14_74
 
 /-- **Invariance of the Sylow Conjugacy-Class Product Under Choice of Sylow Subgroups:**
 for every finite group `G`, the product `∏ p : (Nat.card G).primeFactors, Nat.card (ConjClasses (P p))`
@@ -77,4 +77,4 @@ theorem kourovka_14_74.variants.nilpotent_eq (G : Type) [Group G] [Finite G]
       ∏ p : (Nat.card G).primeFactors, Nat.card (ConjClasses (P p)) := by
   sorry
 
-end Kourovka.«14.74»
+end Kourovka.P14_74

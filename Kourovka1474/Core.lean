@@ -13,7 +13,7 @@ public import Mathlib.Data.Fintype.BigOperators
 
 @[expose] public section
 
-namespace Kourovka.«14.74»
+namespace Kourovka.P14_74
 
 private theorem ccSurj (G : Type*) [Group G] :
     Function.Surjective (ConjClasses.mk : G → ConjClasses G) := by
@@ -263,4 +263,4 @@ theorem kourovka_14_74.variants.abelian_eq (G : Type) [CommGroup G] [Finite G]
   refine kourovka_14_74.variants.nilpotent_eq G ?_ P
   infer_instance
 
-end Kourovka.«14.74»
+end Kourovka.P14_74
